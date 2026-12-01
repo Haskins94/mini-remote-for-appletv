@@ -1,0 +1,4 @@
+pyatv==0.18.0
+aiowebostv==0.4.2
+pyobjc-core==11.1
+pyobjc-framework-Cocoa==11.1

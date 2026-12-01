@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+# personal data (normally stored in ~/Library/Application Support/MiniRemote)
+credentials.json
+config.json
+ui.json
